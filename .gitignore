@@ -44,3 +44,9 @@ dist-ssr/
 .env
 .env.local
 .env.*.local
+build/
+.next/
+__pycache__/
+.venv/
+.vercel/
+*.pyc
